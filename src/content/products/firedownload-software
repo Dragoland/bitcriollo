@@ -12,7 +12,7 @@ images:
 description: "Gestor de descargas de vídeo y audio basado en yt-dlp, con interfaz PySide6."
 ---
 
-## BomApettite
+## FireDownload
 
 Sistema de gestión de pedidos para restaurantes y cafeterias que permite a los clientes ordenar directamente desde su moviles escaneando el codigo QR de su mesa, siendo este un sistema inteligente que identifica desde que mesa se ordena.
 
