@@ -8,7 +8,7 @@ location: "Remoto"
 whatsapp: "5356418463"
 featured: true
 images:
-  - "/images/products/bom-apettite-1.jpg"
+  - "/images/products/Bom-Apettite.png"
 description: "Sistema de gestión de pedidos QR para restaurantes. Incluye instalación y soporte."
 ---
 
