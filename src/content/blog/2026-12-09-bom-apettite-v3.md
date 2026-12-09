@@ -1,8 +1,9 @@
-## title: "🍽️ BOMAPETTITE v3.0: Un Sistema de Pedidos por QR 100% Offline hecho a Medida en Python"
-
+---
+title: "🍽️ BOMAPETTITE v3.0: Un Sistema de Pedidos por QR 100% Offline hecho a Medida en Python"
 date: 2026-12-09
 tags: \[python, fastapi, pyside6, sqlite, qr, software, opensource, negocios, cuba\]
 excerpt: "Después de fusionar lo mejor de dos versiones anteriores, nace BomApettite v3.0: un sistema completo de gestión de pedidos por QR para restaurantes y cafeterías que funciona sin internet, con impresión térmica ESC/POS y panel de escritorio nativo."
+---
 
 # 🍽️ BOMAPETTITE v3.0: Un Sistema de Pedidos por QR 100% Offline hecho a Medida en Python
 
