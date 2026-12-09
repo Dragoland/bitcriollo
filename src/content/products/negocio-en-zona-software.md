@@ -29,4 +29,4 @@ Sistema integral de gestión para pequeños negocios.
 
 ---
 
-*Software desarrollado por BitCriollo.*
+*Software desarrollado por Dragoland, disponible en BitCriollo.*
