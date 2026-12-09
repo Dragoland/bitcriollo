@@ -32,4 +32,4 @@ Sistema de gestión de pedidos para restaurantes y cafeterias que permite a los 
 
 ---
 
-*Software desarrollado por BitCriollo.*
+*Software desarrollado por Dragoland, disponible en BitCriollo.*
