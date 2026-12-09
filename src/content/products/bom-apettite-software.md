@@ -14,14 +14,17 @@ description: "Sistema de gestión de pedidos QR para restaurantes. Incluye insta
 
 ## BomApettite
 
-Sistema completo de gestión de pedidos mediante códigos QR.
+Sistema de gestión de pedidos para restaurantes y cafeterias que permite a los clientes ordenar directamente desde su moviles escaneando el codigo QR de su mesa, siendo este un sistema inteligente que identifica desde que mesa se ordena.
 
 ### Incluye:
 - Menú digital interactivo
 - Gestión de mesas con QR únicos
 - Pedidos en tiempo real
-- Reportes exportables a Excel
+- Dashboard con graficos
+- Reportes exportables a Excel/CSV/JSON
 - Funciona en red local sin internet
+- Configuracion del local
+- Impresion termica ESC/POS
 
 ### Precio
 
