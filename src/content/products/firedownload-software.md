@@ -1,6 +1,6 @@
 ---
 title: "FireDownload — Gestor de descargas de contenido multimedia"
-price: "$0 USD"
+price: "Gratis!"
 category: "software"
 condition: "nuevo"
 seller: "BitCriollo"
