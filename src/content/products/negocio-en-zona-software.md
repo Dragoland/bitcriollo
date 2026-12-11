@@ -6,7 +6,7 @@ condition: "nuevo"
 seller: "BitCriollo"
 location: "Remoto"
 whatsapp: "5356418463"
-featured: true
+featured: false
 images:
   - "/images/products/negocio-zona-1.jpg"
 description: "Software desktop para gestionar inventario, ventas y clientes. 100% offline."
