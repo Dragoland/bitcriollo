@@ -6,7 +6,7 @@ condition: "nuevo"
 seller: "BitCriollo"
 location: "Remoto"
 whatsapp: "5356418463"
-featured: true
+featured: false
 images:
   - "/images/Bom-Apettite.png"
 description: "Sistema de gestión de pedidos QR para restaurantes. Incluye instalación y soporte."
