@@ -2,7 +2,7 @@
 
 title: "🔥 LA TORRE CHAMUSCADA: Un Toma en Llamas, un Cable VGA Fosilizado y la Fuente que Salvó el Día" 
 date: 2026-12-19 
-tags: \[hardware, fuente, vga, reparacion, electricidad, cuba, servidor\] 
+tags: [hardware, fuente, vga, reparacion, electricidad, cuba, servidor] 
 excerpt: "Salí a estirar las piernas y agarrar un poco de vitamina D, y volví con una torre que sobrevivió a un toma corriente en llamas, botones frontales muertos y una fuente de poder haciendo juegos mentales."
 
 ---
